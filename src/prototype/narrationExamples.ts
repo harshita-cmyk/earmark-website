@@ -1,0 +1,48 @@
+import type { PreambleItem } from './types';
+
+// App-generated introductions for the shared stock graph, from CS188 commit dbc1abb.
+export const narrationExamples: PreambleItem[][] = [
+  [
+    {"say":"Share price, 20 trading days."},
+    {"say":"The horizontal axis is day index, days."},
+    {"say":"The vertical axis is Price, measured in dollars."},
+    {"say":"The lowest recorded value is 95 dollars. Here is the lowest reference note."},
+    {"note":48,"name":"C3","ms":450},
+    {"say":"The highest recorded value is 115 dollars. Here is the highest reference note."},
+    {"note":68,"name":"G#4","ms":450},
+    {"say":"The graph starts at 102 dollars. Here is the starting reference note."},
+    {"note":55,"name":"G3","ms":450},
+    {"say":"Each semitone represents 1 dollars. Here are two notes one step apart."},
+    {"note":48,"name":"C3","ms":450},
+    {"note":49,"name":"C#3","ms":450},
+    {"say":"The graph plays over 6 seconds."},
+  ],
+  [
+    {"say":"Share price, 20 trading days."},
+    {"say":"X axis: day index, days."},
+    {"say":"Y axis: Price, dollars."},
+    {"say":"Lowest: 95 dollars."},
+    {"note":48,"name":"C3","ms":450},
+    {"say":"Highest: 115 dollars."},
+    {"note":68,"name":"G#4","ms":450},
+    {"say":"Starting: 102 dollars."},
+    {"note":55,"name":"G3","ms":450},
+    {"say":"Reference: 1 dollars apart."},
+    {"note":48,"name":"C3","ms":450},
+    {"note":49,"name":"C#3","ms":450},
+    {"say":"Length: 6 seconds."},
+  ],
+  [
+    {"say":"Share price, 20 trading days. Day. Price, $."},
+    {"say":"95"},
+    {"note":48,"name":"C3","ms":450},
+    {"say":"115"},
+    {"note":68,"name":"G#4","ms":450},
+    {"say":"102"},
+    {"note":55,"name":"G3","ms":450},
+    {"say":"1"},
+    {"note":48,"name":"C3","ms":450},
+    {"note":49,"name":"C#3","ms":450},
+    {"say":"6"},
+  ],
+];

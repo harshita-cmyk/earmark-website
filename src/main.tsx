@@ -8,6 +8,7 @@ import './light-theme.css';
 
 const EarmarkReveal = lazy(() => import('./components/transformation/EarmarkReveal'));
 const PrototypeGuide = lazy(() => import('./components/PrototypeGuide'));
+const ParallelPrototypes = lazy(() => import('./components/ParallelPrototypes'));
 
 const prototype = 'https://earmark-pi.vercel.app/';
 const researchReadme = 'https://github.com/harshita-cmyk/earmark#readme';
@@ -106,6 +107,7 @@ function App() {
         <Suspense fallback={null}><EarmarkReveal /></Suspense>
         <Suspense fallback={null}><PrototypeGuide /></Suspense>
         <UserResearch />
+        <Suspense fallback={null}><ParallelPrototypes /></Suspense>
       </main>
     </>
   );

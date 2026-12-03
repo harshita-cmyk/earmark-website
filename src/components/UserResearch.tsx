@@ -1,10 +1,10 @@
-/// <reference types="vite/client" />
-
 import './UserResearch.css';
 
-const reviewQuotes: string[] = import.meta.env.DEV
-  ? JSON.parse(import.meta.env.VITE_USER_RESEARCH_QUOTES || '[]')
-  : [];
+const participantQuotes = [
+  "I can tell between two notes which one’s going up and down, but I still couldn’t really tell the magnitude.",
+  "Once the information comes in through the pitch, you also kind of forget the previous one.",
+  "What is the unit per each change in note?",
+];
 
 export default function UserResearch() {
   return (
@@ -62,19 +62,17 @@ export default function UserResearch() {
         </div>
       </section>
 
-      {import.meta.env.DEV && reviewQuotes.length > 0 && (
-        <section className="user-research-row" aria-labelledby="research-quotes">
-          <h3 id="research-quotes">Participant quotes</h3>
-          <div className="user-research-quotes">
-            {reviewQuotes.map(quote => (
-              <figure key={quote}>
-                <blockquote><p>“{quote}”</p></blockquote>
-                <figcaption>Anonymous research participant</figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
-      )}
+      <section className="user-research-row" aria-labelledby="research-quotes">
+        <h3 id="research-quotes">Participant quotes</h3>
+        <div className="user-research-quotes">
+          {participantQuotes.map(quote => (
+            <figure key={quote}>
+              <blockquote><p>“{quote}”</p></blockquote>
+              <figcaption>Anonymous research participant</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
 
       <section className="user-research-row" aria-labelledby="research-direction">
         <h3 id="research-direction">How our research direction changed</h3>
