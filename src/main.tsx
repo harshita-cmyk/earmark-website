@@ -68,7 +68,7 @@ function App() {
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header frame">
         <a className="brand" href="/" aria-current="page">
-          <img src="/images/earmark-logo.webp" alt="Earmark home" width="130" height="36" />
+          <img src="/images/earmark-logo.png" alt="Earmark home" width="1599" height="461" />
         </a>
         <nav aria-label="Main">
           <a href={prototype}>Prototype <OutboundArrow /></a>

@@ -23,7 +23,6 @@
 }
 
 ::selection { background: var(--theme-accent); color: var(--theme-paper); }
-.brand img { mix-blend-mode: multiply; }
 .gradient-text { color: var(--theme-accent); }
 @media (forced-colors: none) {
   .gradient-text__content { background-image: var(--theme-gradient); }
