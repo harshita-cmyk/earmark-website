@@ -2,6 +2,7 @@ import { lazy, StrictMode, Suspense } from 'react';
 import { createRoot } from 'react-dom/client';
 import GradientText from './components/GradientText';
 import ResearchStory from './components/ResearchStory';
+import { DemoAndFindings, DesignProcess, FinalSystem, ParallelPrototyping } from './components/ProjectSections';
 import './styles.css';
 import './light-theme.css';
 
@@ -9,6 +10,14 @@ const EarmarkReveal = lazy(() => import('./components/transformation/EarmarkReve
 const PrototypeGuide = lazy(() => import('./components/PrototypeGuide'));
 
 const prototype = 'https://earmark-pi.vercel.app/';
+const sections = [
+  ['research', 'Research'],
+  ['design-process', 'Design Process'],
+  ['parallel-prototyping', 'Parallel Prototyping'],
+  ['final-system', 'Final System'],
+  ['demo', 'Demo'],
+  ['findings', 'Findings'],
+] as const;
 
 function OutboundArrow() {
   return (
@@ -55,8 +64,11 @@ function App() {
         <a className="brand" href="/" aria-current="page">
           <img src="/images/earmark-logo.webp" alt="Earmark home" width="130" height="36" />
         </a>
-        <nav aria-label="Main">
-          <a href={prototype}>Open Earmark <OutboundArrow /></a>
+        <nav aria-label="Project sections">
+          <ul className="section-nav">
+            {sections.map(([id, label]) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}
+            <li><a href={prototype}>Open Earmark <OutboundArrow /></a></li>
+          </ul>
         </nav>
       </header>
       <main id="main" tabIndex={-1}>
@@ -83,8 +95,13 @@ function App() {
           </section>
         </div>
         <ResearchStory />
+        <DesignProcess />
+        <ParallelPrototyping />
         <Suspense fallback={null}><EarmarkReveal /></Suspense>
-        <Suspense fallback={null}><PrototypeGuide /></Suspense>
+        <FinalSystem>
+          <Suspense fallback={null}><PrototypeGuide /></Suspense>
+        </FinalSystem>
+        <DemoAndFindings />
       </main>
     </>
   );
