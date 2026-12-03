@@ -97,6 +97,10 @@ function App() {
             <GraphMotif />
           </section>
         </div>
+        <section className="frame problem-statement" aria-labelledby="problem-statement-title">
+          <h2 id="problem-statement-title">Problem Statement</h2>
+          <p>People who cannot rely on visual continuous graphs need to understand changes and trends through sound. However, a sequence of pitches can be difficult to interpret without knowing what the notes represent or where the listener is on the graph.</p>
+        </section>
         <ResearchStory />
         <Suspense fallback={null}><EarmarkReveal /></Suspense>
         <Suspense fallback={null}><PrototypeGuide /></Suspense>

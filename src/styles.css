@@ -220,3 +220,29 @@ h1 {
   .graph-points circle { fill: Canvas; stroke: CanvasText; }
   .graph-guides { stroke: GrayText; }
 }
+
+.problem-statement {
+  display: grid;
+  align-items: baseline;
+  gap: 1rem clamp(2rem, 5vw, 4.5rem);
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  border-top: 1px solid var(--rule);
+}
+
+.problem-statement h2 {
+  margin: 0;
+  font: 400 clamp(2rem, 4vw, 3.25rem)/1.12 "Instrument Serif", Georgia, serif;
+  letter-spacing: -.025em;
+}
+
+.problem-statement p {
+  max-inline-size: 58ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.0625rem, 1.65vw, 1.25rem);
+  line-height: 1.55;
+}
+
+@media (min-width: 52rem) {
+  .problem-statement { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
