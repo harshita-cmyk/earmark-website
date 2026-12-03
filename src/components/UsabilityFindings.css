@@ -1,0 +1,68 @@
+.usability-findings {
+  padding-block-end: clamp(2.5rem, 6vw, 6rem);
+  border-top: 1px solid var(--rule);
+}
+
+.usability-findings-opening,
+.usability-findings-takeaway {
+  display: grid;
+  align-items: baseline;
+  gap: 1rem clamp(2rem, 5vw, 4.5rem);
+  padding-block: clamp(1.5rem, 4vw, 3.25rem);
+}
+
+.usability-findings h2,
+.usability-findings h3 {
+  margin: 0;
+  font: 400 clamp(1.75rem, 3vw, 2.5rem)/1.12 "Instrument Serif", Georgia, serif;
+  letter-spacing: -.025em;
+}
+
+.usability-findings h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+
+.usability-findings p,
+.usability-findings dd {
+  max-inline-size: 62ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.0625rem, 1.65vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.usability-findings-list {
+  margin: 0;
+  padding-inline-start: 1.75rem;
+  list-style: decimal-leading-zero;
+}
+
+.usability-findings-list > li {
+  padding-block: clamp(1.25rem, 3vw, 2.25rem);
+  padding-inline-start: .5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.usability-findings-list > li::marker {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.usability-finding-pair {
+  display: grid;
+  gap: .75rem clamp(1.5rem, 4vw, 3rem);
+  margin: .9rem 0 0;
+}
+
+.usability-finding-pair dt {
+  margin-block-end: .25rem;
+  font-weight: 600;
+}
+
+.usability-findings-takeaway { border-top: 1px solid var(--rule); }
+
+@media (min-width: 52rem) {
+  .usability-findings-opening,
+  .usability-findings-takeaway { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+
+  .usability-finding-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
