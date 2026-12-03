@@ -323,7 +323,7 @@ export default function PrototypeGuide() {
         </div>
         <div className="guide-step" data-guide-step>
           <h3>Try another graph.</h3>
-          <p><a className="guide-explore" href="https://earmark-pi.vercel.app/">Explore the prototype</a></p>
+          <p><a className="guide-explore" href="https://earmark-pi.vercel.app/">Open Earmark</a></p>
         </div>
       </div>
     </section>

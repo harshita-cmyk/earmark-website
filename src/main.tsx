@@ -1,4 +1,4 @@
-import { lazy, StrictMode, Suspense, type MouseEvent } from 'react';
+import { lazy, StrictMode, Suspense } from 'react';
 import { createRoot } from 'react-dom/client';
 import GradientText from './components/GradientText';
 import ResearchStory from './components/ResearchStory';
@@ -9,7 +9,6 @@ const EarmarkReveal = lazy(() => import('./components/transformation/EarmarkReve
 const PrototypeGuide = lazy(() => import('./components/PrototypeGuide'));
 
 const prototype = 'https://earmark-pi.vercel.app/';
-const researchReadme = 'https://github.com/harshita-cmyk/earmark#readme';
 
 function OutboundArrow() {
   return (
@@ -17,20 +16,6 @@ function OutboundArrow() {
       <path d="M4 12 12 4M5 4h7v7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
-}
-
-function ResearchLink() {
-  function followResearch(event: MouseEvent<HTMLAnchorElement>) {
-    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-
-    const research = document.getElementById('research');
-    if (research) {
-      event.preventDefault();
-      window.location.hash = research.id;
-    }
-  }
-
-  return <a className="research-link" href={researchReadme} onClick={followResearch}>Explore the research</a>;
 }
 
 function GraphMotif() {
@@ -71,7 +56,7 @@ function App() {
           <img src="/images/earmark-logo.webp" alt="Earmark home" width="130" height="36" />
         </a>
         <nav aria-label="Main">
-          <a href={prototype}>Prototype <OutboundArrow /></a>
+          <a href={prototype}>Open Earmark <OutboundArrow /></a>
         </nav>
       </header>
       <main id="main" tabIndex={-1}>
@@ -85,12 +70,12 @@ function App() {
                 </h1>
               </div>
               <div className="hero-intro">
-                <p>We've spent centuries learning to visualize graphs. Earmark asks what happens when we begin to listen.</p>
+                <p>Blind and low-vision readers need ways to interpret line graphs through audio. Pitch can convey the direction of a trend, but listeners also need context to judge when it changed, by how much, and what the values mean.</p>
                 <div className="hero-actions">
                   <a className="primary-link" href={prototype}>
-                    Explore Earmark <OutboundArrow />
+                    Open Earmark <OutboundArrow />
                   </a>
-                  <ResearchLink />
+                  <a className="research-link" href="#research">Explore the research</a>
                 </div>
               </div>
             </div>
