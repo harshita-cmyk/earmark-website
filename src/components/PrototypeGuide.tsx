@@ -260,19 +260,19 @@ export default function PrototypeGuide() {
       <GuideFigure stage={busy || player.status === 'paused' ? 4 : stage} reference={reference} index={index} />
       <div className="guide-story">
         <div className="guide-step" data-guide-step>
-          <h3 id="guide-title">What would make sound easier to understand?</h3>
+          <h2 id="guide-title">What would make sound easier to understand?</h2>
           <p>Earmark explores how sound can communicate more than the direction of a graph. We’ll leave the COIN research chart behind and listen to what changes when we add context to an <strong>illustrative 20-day chart</strong> from the prototype.</p>
         </div>
         <div className="guide-step" data-guide-step>
-          <h4>Start with the data.</h4>
+          <h3>Start with the data.</h3>
           <p>Each point is one trading day’s share price. These are the values we’ll listen to.</p>
         </div>
         <div className="guide-step" data-guide-step>
-          <h4>Now, give it a pitch.</h4>
+          <h3>Now, give it a pitch.</h3>
           <p>Higher prices map to higher piano notes. The melody follows the same order as the trading days.</p>
         </div>
         <div className="guide-step" data-guide-step>
-          <h4>But notes need meaning.</h4>
+          <h3>But notes need meaning.</h3>
           <p>A few reference notes give the melody a scale and a starting point.</p>
           <label className="guide-cue-opt-in">
             <input type="checkbox" checked={scrollSound} onChange={event => void toggleScrollSound(event.target.checked)} />
@@ -293,7 +293,7 @@ export default function PrototypeGuide() {
           <p className="guide-cue-status" role="status">{cueError}</p>
         </div>
         <div className="guide-step guide-listen" data-guide-step data-guide-listening>
-          <h4>Hear the difference.</h4>
+          <h3>Hear the difference.</h3>
           <p>Listen to the same graph with and without the introduction. What’s easier to place once you know the starting pitch and scale?</p>
           <div className="guide-transport">
             <button type="button" onClick={primaryAction}>{primaryLabel}</button>
@@ -322,8 +322,8 @@ export default function PrototypeGuide() {
           <p className="guide-credit">Salamander Grand Piano by Alexander Holm · <a href="https://github.com/Tonejs/audio/tree/master/salamander">Tone.js samples</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
         </div>
         <div className="guide-step" data-guide-step>
-          <h4>Try another graph.</h4>
-          <p><a className="guide-explore" href="https://earmark-pi.vercel.app/">Open Earmark</a></p>
+          <h3>Try another graph.</h3>
+          <p><a className="guide-explore" href="https://earmark-pi.vercel.app/">Explore the prototype</a></p>
         </div>
       </div>
     </section>
