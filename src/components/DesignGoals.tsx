@@ -29,6 +29,10 @@ export default function DesignGoals() {
             </ul>
           </div>
           <div>
+            <h4>Extent of embodiment: Partially embodied</h4>
+            <p>The final system incorporates numerical reference points and consistent pitch-to-value mappings. However, usability testing revealed continued difficulties with numerical interpretation and reference note retention.</p>
+          </div>
+          <div>
             <h4>Remaining limitations</h4>
             <p>Discrete musical pitches may not adequately distinguish small numerical changes. Users may also struggle to retain reference notes while listening. Further evaluation is needed to determine whether our protocol improves numerical interpretation accuracy.</p>
           </div>
@@ -50,6 +54,10 @@ export default function DesignGoals() {
               <li>Exploration of shorter contextual introductions.</li>
               <li>Guided training and feedback to develop familiarity with the listening protocol.</li>
             </ul>
+          </div>
+          <div>
+            <h4>Extent of embodiment: Partially embodied</h4>
+            <p>The final system supports repeated playback, position and value announcements, and guided training. However, users still experience challenges with auditory memory and playback speed, and the system does not yet support adjustable playback speeds or segment-based navigation.</p>
           </div>
           <div>
             <h4>Remaining limitations</h4>
