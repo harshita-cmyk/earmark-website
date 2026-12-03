@@ -2,6 +2,7 @@ import { lazy, StrictMode, Suspense, type MouseEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import GradientText from './components/GradientText';
 import ResearchStory from './components/ResearchStory';
+import UserResearch from './components/UserResearch';
 import './styles.css';
 import './light-theme.css';
 
@@ -104,6 +105,7 @@ function App() {
         <ResearchStory />
         <Suspense fallback={null}><EarmarkReveal /></Suspense>
         <Suspense fallback={null}><PrototypeGuide /></Suspense>
+        <UserResearch />
       </main>
     </>
   );
